@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "ultramanhayata",
+    "name": "Ultraman Hayata",
+    "description": "Unofficial Ultraman Hayata fan mod.",
+    "version": "${version}",
+    "mcversion": "1.7.10",
+    "authorList": ["YourName"]
+  }
+]
