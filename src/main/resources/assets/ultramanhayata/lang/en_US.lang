@@ -1,1 +1,6 @@
 itemGroup.ultramanhayata=Ultraman Hayata
+item.ultramanhayata.beta_capsule.name=Beta Capsule
+message.ultramanhayata.form.transforming=Transforming...
+message.ultramanhayata.form.ultraman=You are now Ultraman.
+message.ultramanhayata.form.reverting=Reverting...
+message.ultramanhayata.form.hayata=You are now Shin Hayata.
